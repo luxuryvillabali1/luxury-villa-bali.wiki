@@ -1,4 +1,4 @@
-**# What Makes a Luxury Villa in Bali Truly Luxurious? From Service to Space, What to Expect**
+# What Makes a Luxury Villa in Bali Truly Luxurious? From Service to Space, What to Expect
 
 ![Uploading image.png…](https://framerusercontent.com/images/X0ewTVK1OCvBB8FowY1rhw442g.webp)
 

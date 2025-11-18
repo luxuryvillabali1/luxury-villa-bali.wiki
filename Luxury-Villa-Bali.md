@@ -29,8 +29,12 @@ Luxury is also about comfort and effortless access to everything you might need.
 
 
 Two sparkling swimming pools, ample sun-loungers, garden views and the outdoor/indoor living merge the best of both worlds: tropical open-air charm with a high-end resort feel. 
+
+
 The details matter: comfortable seating, outdoor dining areas, and spaces for both group gatherings and moments of quiet reflection. This infrastructure supports the luxury lifestyle of a villa stay.
+
 White-glove service at every turn
+
 One of the most defining features of a luxury villa is the staff and service you receive. At Villa Kinaree Estate, guests are catered to by a full team of professionals: private butlers, chefs, housekeeping, gardeners, security, spa therapists, chauffeurs and a 24-hour manager. 
 This means you can arrive and immediately shift into holiday mode: breakfast prepared, grocery shopping done, spa treatments booked, transfer arranged—without you lifting a finger. Guest reviews highlight staff going “above and beyond” to create memorable stays, often referencing names of specific staff members who made the difference. 
 For a villa to feel truly luxurious, service must feel intuitive and seamless.
